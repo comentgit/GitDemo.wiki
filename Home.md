@@ -1,5 +1,5 @@
 ## 本项目采用node + react + webpack 的方式进行开发
-### 前提安装好node  
+### 前提安装好node,整个过程注意文件的路径   
 > node版本：6.4+  
 express版本：3.3.8  
 webpack版本：1.13.2  
