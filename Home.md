@@ -1,7 +1,8 @@
 ## 本项目采用node + react + webpack 的方式进行开发
+### 前提安装好node  
 > node版本：6.4+  
 express版本：3.3.8  
-webpack版本：1.13.2
+webpack版本：1.13.2  
 详情见下面的package.json文件
 ```
 {
@@ -37,5 +38,6 @@ webpack版本：1.13.2
   }
 }
 ```
+> fork之后直接npm install,在控制台定位到项目的目录下，在控制台直接输入"npm run dev",之后再浏览器地址栏输入"localhost:8080"即可看到效果。
 
 
